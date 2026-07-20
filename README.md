@@ -1,21 +1,41 @@
-# Student Management System (MERN) - Basic CRUD
-This is a minimal MERN stack project (MongoDB, Express, React, Node) implementing **Basic CRUD for Students**.
+# Student Management System (MERN)
 
-## Structure
-- backend/ - Express API
-- frontend/ - React app (minimal, uses fetch to talk to backend)
+## Overview
+A full-stack Student Management System built using MongoDB, Express.js, React.js, and Node.js.
 
-## Notes
-- Backend expects a MongoDB URI in `backend/.env` as `MONGO_URI`.
-- To run backend:
-  ```
-  cd backend
-  npm install
-  npm run dev
-  ```
-- To run frontend:
-  ```
-  cd frontend
-  npm install
-  npm start
-  ```
+## Features
+- Add Student
+- View Students
+- Update Student
+- Delete Student
+- REST API Integration
+- Responsive UI
+
+## Tech Stack
+- React
+- Node.js
+- Express.js
+- MongoDB
+- Axios
+
+## Folder Structure
+backend/
+frontend/
+
+## Installation
+
+### Backend
+cd backend
+npm install
+npm start
+
+### Frontend
+cd frontend
+npm install
+npm start
+
+## Screenshots
+(Add screenshots)
+
+## Author
+Nagaraj Gouda
