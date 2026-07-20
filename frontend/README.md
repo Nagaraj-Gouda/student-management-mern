@@ -1,0 +1,1 @@
+Frontend: Minimal React app. Edit API base via REACT_APP_API_BASE environment variable if backend runs elsewhere.
